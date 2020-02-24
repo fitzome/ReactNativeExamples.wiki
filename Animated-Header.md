@@ -1,3 +1,4 @@
+![Example](https://firebasestorage.googleapis.com/v0/b/pati-tas.appspot.com/o/ezgif-2-366aeb05a161.gif?alt=media&token=be74fc78-b549-498b-9744-781f243a3393)
 Learn how to create an animated header using the Animated API.
 
 ### #1 Create An Animated Value
